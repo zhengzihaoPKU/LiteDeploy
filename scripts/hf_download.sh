@@ -1,0 +1,1 @@
+hf download onnx-community/Qwen2.5-0.5B-Instruct-ONNX --local-dir ./models
